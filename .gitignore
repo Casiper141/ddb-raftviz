@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# 课程报告与解读材料：随课程报告单独提交，不进入代码仓库
+分布式数据库大作业报告.docx
+分布式数据库大作业报告.pdf
+分布式数据库大作业报告_v2.pdf
+解读文档/
